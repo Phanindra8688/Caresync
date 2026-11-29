@@ -6,10 +6,6 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"container": {
-				"type": "string",
-				"defaultValue": "source"
-			},
 			"folder": {
 				"type": "string"
 			}
