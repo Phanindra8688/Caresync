@@ -8,6 +8,10 @@
 		"parameters": {
 			"folder": {
 				"type": "string"
+			},
+			"container": {
+				"type": "string",
+				"defaultValue": "source"
 			}
 		},
 		"annotations": [],
