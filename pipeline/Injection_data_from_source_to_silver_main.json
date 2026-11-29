@@ -140,7 +140,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "update ctrl.audit_log set status='Failed', end_time=SYSUTCDATETIME() WHERE adf_run_id = pipeline().parameters.adf_run_id AND\ntable_id = @{item().table_id}",
+											"value": "update ctrl.audit_log set status='Failed', end_time=SYSUTCDATETIME() WHERE adf_run_id = @{pipeline().parameters.adf_run_id} AND\ntable_id = @{item().table_id}",
 											"type": "Expression"
 										}
 									}
