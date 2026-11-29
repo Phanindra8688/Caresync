@@ -322,7 +322,7 @@
 					},
 					"cases": [
 						{
-							"value": "Posgresql",
+							"value": "neon_postgres",
 							"activities": [
 								{
 									"name": "source to silver",
@@ -387,7 +387,7 @@
 							]
 						},
 						{
-							"value": "ADLS CSV",
+							"value": "adls_csv",
 							"activities": [
 								{
 									"name": "Copy data from source to landing",
