@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-caresync-2k26"
+		},
+		"LS_AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://Caresyncvaultname.vault.azure.net/"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "svrcaresync.database.windows.net"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "DB-caresync"
+		},
+		"LS_AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "caresync"
+		},
+		"LS_PostgreSql_properties_typeProperties_server": {
+			"value": "ep-weathered-truth-be46n9ga-pooler.c-9.us-east-2.aws.neon.tech"
+		},
+		"LS_PostgreSql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_PostgreSql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_caresync_properties_typeProperties_url": {
+			"value": "https://caresyncproject2k26.dfs.core.windows.net/"
+		},
+		"adb_access_token_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1127-051628-9kc1kj17"
+		}
+	}
+}
